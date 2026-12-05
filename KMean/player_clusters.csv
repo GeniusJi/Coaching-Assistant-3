@@ -1,0 +1,327 @@
+
+DEF:
+            Player Name Position  Cluster
+         Jurriën Timber      DEF        1
+            Ian Maatsen      DEF        1
+             Matty Cash      DEF        1
+            Lucas Digne      DEF        1
+             Adam Smith      DEF        1
+          Marcos Senesi      DEF        1
+        Kristoffer Ajer      DEF        1
+           Milos Kerkez      DEF        1
+       Pervis Estupiñán      DEF        1
+             Malo Gusto      DEF        1
+            Reece James      DEF        1
+             Kenny Tete      DEF        1
+      Vitalii Mykolenko      DEF        1
+           Ashley Young      DEF        1
+        Tyrick Mitchell      DEF        1
+           Daniel Muñoz      DEF        1
+            Ben Johnson      DEF        1
+             Leif Davis      DEF        1
+            Luke Thomas      DEF        1
+           James Justin      DEF        1
+     Victor Kristiansen      DEF        1
+        Cristian Romero      DEF        1
+         Destiny Udogie      DEF        1
+     Kyle Walker-Peters      DEF        1
+      Yukinari Sugawara      DEF        1
+        Tino Livramento      DEF        1
+          Neco Williams      DEF        1
+      Noussair Mazraoui      DEF        1
+        Kieran Trippier      DEF        1
+            Diogo Dalot      DEF        1
+             Rico Lewis      DEF        1
+ Trent Alexander-Arnold      DEF        1
+            Djed Spence      DEF        1
+            Pedro Porro      DEF        1
+             Lewis Hall      DEF        1
+               Ola Aina      DEF        1
+             James Bree      DEF        1
+        Rayan Aït-Nouri      DEF        1
+             João Gomes      DEF        1
+        Vladimír Coufal      DEF        1
+          Nélson Semedo      DEF        1
+      Aaron Wan-Bissaka      DEF        1
+      Jean-Clair Todibo      DEF        1
+          Ethan Pinnock      DEF        2
+         Nathan Collins      DEF        2
+             Lewis Dunk      DEF        2
+        Trevoh Chalobah      DEF        2
+       Tosin Adarabioyo      DEF        2
+              Wout Faes      DEF        2
+     Jannik Vestergaard      DEF        2
+          Calvin Bassey      DEF        2
+       Joachim Andersen      DEF        2
+     Jarrad Branthwaite      DEF        2
+     Jan Paul van Hecke      DEF        2
+             Ezri Konsa      DEF        2
+         Illia Zabarnyi      DEF        2
+           Levi Colwill      DEF        2
+         Marc Cucurella      DEF        2
+      Sepp van den Berg      DEF        2
+         William Saliba      DEF        2
+           Dean Huijsen      DEF        2
+             Pau Torres      DEF        2
+           Jakub Kiwior      DEF        2
+      Gabriel Magalhães      DEF        2
+      Maximilian Kilman      DEF        2
+Konstantinos Mavropanos      DEF        2
+  Taylor Harwood-Bellis      DEF        2
+             Ben Davies      DEF        2
+          Jack Stephens      DEF        2
+                Murillo      DEF        2
+           Jan Bednarek      DEF        2
+        Ibrahima Konaté      DEF        2
+             Toti Gomes      DEF        2
+           Matt Doherty      DEF        2
+          Jacob Greaves      DEF        2
+            Dara O'Shea      DEF        2
+          Axel Tuanzebe      DEF        2
+        Luke Woolfenden      DEF        2
+            Conor Coady      DEF        2
+         Andy Robertson      DEF        2
+         Chris Richards      DEF        2
+        Maxence Lacroix      DEF        2
+             Marc Guéhi      DEF        2
+              Issa Diop      DEF        2
+        James Tarkowski      DEF        2
+       Antonee Robinson      DEF        2
+          Manuel Akanji      DEF        2
+             Rúben Dias      DEF        2
+           Fabian Schär      DEF        2
+               Dan Burn      DEF        2
+      Lisandro Martínez      DEF        2
+       Matthijs de Ligt      DEF        2
+              Leny Yoro      DEF        2
+          Harry Maguire      DEF        2
+         Josko Gvardiol      DEF        2
+        Virgil van Dijk      DEF        2
+       Micky van de Ven      DEF        2
+          Radu Dragusin      DEF        2
+            Caleb Okoli      DEF        3
+       Timothy Castagne      DEF        3
+          Wesley Fofana      DEF        3
+     Myles Lewis-Skelly      DEF        3
+           Joël Veltman      DEF        3
+          Mads Roerslev      DEF        3
+           Tyrone Mings      DEF        3
+              Ben White      DEF        3
+        Cameron Burgess      DEF        3
+          Michael Keane      DEF        3
+           Ryan Manning      DEF        3
+      Nikola Milenkovic      DEF        3
+       Emmanuel Agbadou      DEF        3
+         Santiago Bueno      DEF        3
+         Touches  Clearances Rate  Dispossessions Rate  Shots Rate  Tackles Rate  Interceptions/Recoveries Rate  Progressive Carries Rate  Final-Third Passes Rate  Final-Third Pass Success Rate
+Cluster                                                                                                                                                                                          
+1           1.14             4.20                 1.12        0.97          3.52                           6.66                      7.72                    18.37                          74.11
+2           1.33             6.66                 0.26        0.75          1.96                           5.86                      7.12                    13.96                          70.04
+3           0.70             7.33                 0.36        0.87          2.43                          16.05                     21.91                    42.21                          78.90
+
+Players per cluster:
+Cluster
+1    43
+2    55
+3    14
+Name: count, dtype: int64
+
+MID:
+           Player Name Position  Cluster
+           Declan Rice      MID        1
+       Martin Ødegaard      MID        1
+         Thomas Partey      MID        1
+           John McGinn      MID        1
+       Justin Kluivert      MID        1
+      Marcus Tavernier      MID        1
+       Youri Tielemans      MID        1
+      Mikkel Damsgaard      MID        1
+        Enzo Fernández      MID        1
+           Cole Palmer      MID        1
+          Eberechi Eze      MID        1
+        Moisés Caicedo      MID        1
+         Carlos Baleba      MID        1
+            Alex Iwobi      MID        1
+      Emile Smith Rowe      MID        1
+          Ismaïla Sarr      MID        1
+      Omari Hutchinson      MID        1
+   Alexis Mac Allister      MID        1
+          Curtis Jones      MID        1
+    Bilal El Khannouss      MID        1
+             Pape Sarr      MID        1
+       Bruno Guimarães      MID        1
+       Bruno Fernandes      MID        1
+           Amad Diallo      MID        1
+            Phil Foden      MID        1
+         Matheus Nunes      MID        1
+         Mateo Kovacic      MID        1
+       Kevin De Bruyne      MID        1
+        Ilkay Gündogan      MID        1
+        Bernardo Silva      MID        1
+      Ryan Gravenberch      MID        1
+    Dominik Szoboszlai      MID        1
+         Sandro Tonali      MID        1
+    Morgan Gibbs-White      MID        1
+        James Maddison      MID        1
+      Mateus Fernandes      MID        1
+         Lucas Paquetá      MID        1
+         Matheus Cunha      MID        1
+           Harry Winks      MID        2
+         Daichi Kamada      MID        2
+            Sasa Lukic      MID        2
+           Alex Palmer      MID        2
+          Sander Berge      MID        2
+          Jens Cajuste      MID        2
+          James Garner      MID        2
+          Jake O'Brien      MID        2
+           Yasin Ayari      MID        2
+       Jefferson Lerma      MID        2
+          Oliver Skipp      MID        2
+             Sam Morsy      MID        2
+       Kalvin Phillips      MID        2
+     Boubakary Soumaré      MID        2
+          Mats Wieffer      MID        2
+          Amadou Onana      MID        2
+    Keane Lewis-Potter      MID        2
+    Christian Nørgaard      MID        2
+          Adam Wharton      MID        2
+      Jack Hinshelwood      MID        2
+       Yehor Yarmoliuk      MID        2
+         Vitaly Janelt      MID        2
+            Lewis Cook      MID        2
+           Tyler Adams      MID        2
+         Ryan Christie      MID        2
+       Boubacar Kamara      MID        2
+         Wilfred Ndidi      MID        2
+         Idrissa Gueye      MID        2
+           Archie Gray      MID        2
+             Joe Aribo      MID        2
+              Casemiro      MID        2
+          Flynn Downes      MID        2
+     Nicolás Domínguez      MID        2
+         Kobbie Mainoo      MID        2
+         Yves Bissouma      MID        2
+          Tomás Soucek      MID        2
+          Mario Lemina      MID        2
+     James Ward-Prowse      MID        2
+     Rodrigo Bentancur      MID        2
+       Guido Rodríguez      MID        2
+       Elliot Anderson      MID        2
+                 André      MID        2
+    Facundo Buonanotte      MID        3
+          Julio Enciso      MID        3
+    Abdoulaye Doucouré      MID        3
+           Will Hughes      MID        3
+          Orel Mangala      MID        3
+      Jesper Lindstrøm      MID        3
+       Andreas Pereira      MID        3
+           Jordan Ayew      MID        3
+         Jack Harrison      MID        3
+         Dwight McNeil      MID        3
+          Harry Wilson      MID        3
+          Jacob Ramsey      MID        3
+         Morgan Rogers      MID        3
+        Dango Ouattara      MID        3
+          Mikel Merino      MID        3
+      Georginio Rutter      MID        3
+        Lucas Bergvall      MID        3
+      Dejan Kulusevski      MID        3
+      Lesley Ugochukwu      MID        3
+            Ryan Yates      MID        3
+           Joe Willock      MID        3
+             Joelinton      MID        3
+     Christian Eriksen      MID        3
+         Manuel Ugarte      MID        3
+    Alejandro Garnacho      MID        3
+        Mohammed Kudus      MID        3
+          Carlos Soler      MID        3
+         Edson Álvarez      MID        3
+Jean-Ricner Bellegarde      MID        3
+         Touches  Clearances Rate  Dispossessions Rate  Shots Rate  Tackles Rate  Interceptions/Recoveries Rate  Progressive Carries Rate  Final-Third Passes Rate  Final-Third Pass Success Rate
+Cluster                                                                                                                                                                                          
+1           1.29             1.07                 2.03        2.89          2.78                           5.83                      8.27                    16.22                          71.04
+2           0.92             3.21                 1.22        1.29          4.02                           7.41                      8.55                    16.22                          69.41
+3           0.73             1.91                 3.12        3.45          3.59                          14.89                     15.70                    34.84                          75.45
+
+Players per cluster:
+Cluster
+1    38
+2    42
+3    29
+Name: count, dtype: int64
+
+FWD:
+          Player Name Position  Cluster
+          Bukayo Saka      FWD        1
+   Gabriel Martinelli      FWD        1
+     Leandro Trossard      FWD        1
+          Leon Bailey      FWD        1
+      Antoine Semenyo      FWD        1
+         Kaoru Mitoma      FWD        1
+         Kevin Schade      FWD        1
+         Bryan Mbeumo      FWD        1
+           João Pedro      FWD        1
+         Noni Madueke      FWD        1
+         Adama Traoré      FWD        1
+        Iliman Ndiaye      FWD        1
+           Pedro Neto      FWD        1
+       Yankuba Minteh      FWD        1
+         Jadon Sancho      FWD        1
+      Stephy Mavididi      FWD        1
+          Jérémy Doku      FWD        1
+              Savinho      FWD        1
+         Jacob Murphy      FWD        1
+       Anthony Elanga      FWD        1
+        Son Heung-Min      FWD        1
+         Jarrod Bowen      FWD        1
+   Callum Hudson-Odoi      FWD        1
+        Tyler Dibling      FWD        1
+       Anthony Gordon      FWD        1
+        Mohamed Salah      FWD        1
+       Joshua Zirkzee      FWD        1
+        Harvey Barnes      FWD        1
+            Luis Díaz      FWD        1
+       Adam Armstrong      FWD        2
+         Raúl Jiménez      FWD        2
+          Yoane Wissa      FWD        2
+      Dominic Solanke      FWD        2
+ Jørgen Strand Larsen      FWD        2
+           Chris Wood      FWD        2
+       Cameron Archer      FWD        2
+                 Beto      FWD        2
+Dominic Calvert-Lewin      FWD        2
+          Jack Clarke      FWD        2
+           Liam Delap      FWD        2
+ Jean-Philippe Mateta      FWD        2
+      Nicolas Jackson      FWD        2
+          Kai Havertz      FWD        2
+        Ollie Watkins      FWD        2
+        Danny Welbeck      FWD        2
+            Evanilson      FWD        2
+          Jamie Vardy      FWD        2
+       Alexander Isak      FWD        2
+       Erling Haaland      FWD        2
+         Darwin Núñez      FWD        2
+      Marcus Rashford      FWD        3
+        Simon Adingra      FWD        3
+         Sam Szmodics      FWD        3
+        Eddie Nketiah      FWD        3
+           Cody Gakpo      FWD        3
+           Diogo Jota      FWD        3
+       Rasmus Højlund      FWD        3
+        Omar Marmoush      FWD        3
+         Paul Onuachu      FWD        3
+   Kamaldeen Sulemana      FWD        3
+      Brennan Johnson      FWD        3
+         Touches  Clearances Rate  Dispossessions Rate  Shots Rate  Tackles Rate  Interceptions/Recoveries Rate  Progressive Carries Rate  Final-Third Passes Rate  Final-Third Pass Success Rate
+Cluster                                                                                                                                                                                          
+1           0.86             1.11                 3.36        4.59          2.38                          10.35                     13.89                    25.26                          73.07
+2           0.53             2.83                 4.66        8.43          2.41                          12.92                     16.80                    34.43                          72.19
+3           0.44             1.60                 3.64        6.60          2.60                          22.40                     33.86                    67.46                          79.80
+
+Players per cluster:
+Cluster
+1    29
+2    21
+3    11
+Name: count, dtype: int64
